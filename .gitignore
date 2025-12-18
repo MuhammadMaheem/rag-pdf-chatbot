@@ -215,15 +215,10 @@ node_modules/
 
 # Testing
 .yarn/install-state.gz
-coverage/
 
 # Next.js build output
 .next/
 out/
-build/
-
-# Production
-dist/
 
 # Misc
 .DS_Store
@@ -245,6 +240,3 @@ next-env.d.ts
 # Environment variables
 # (additional patterns for Next.js projects)
 .env*.local
-.env.development.local
-.env.test.local
-.env.production.local
